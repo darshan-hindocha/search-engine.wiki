@@ -1,0 +1,1 @@
+Looks perfect! Let's hope the API is good 🤞 https://github.com/axa-group/Parsr/blob/master/server/src/processing/README.md#1-current-processing-modules
